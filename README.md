@@ -217,7 +217,6 @@ Excalibur/
 | 👤 | **Ziad Zouhri** |
 | 👤 | **Yahya Khaldoune** |
 | 👤 | **El Mahdi Idmalek** |
-| 👤 | **Pussy V3** |
 
 ## 🎓 Academic Project
 
